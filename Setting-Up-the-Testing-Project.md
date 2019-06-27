@@ -1,6 +1,8 @@
 ## Getting Started with the QATestingCore
 
-Fistly, setup your project dependencies using `Nuget Package Solution Center`.
+### First
+
+Let´s setup your project dependencies using `Nuget Package Solution Center`.
 
 We will consider the following libraries:
 - Xunit
@@ -17,19 +19,20 @@ Or setup directly in the file `XUnitTestProject.csproj ` adding as following
 ```
 Once you have already setup your testing project dependencies, we will have some steps to setup your testing project properly.
 
-### First
+### Second
 
 We suggest to create the following folder structure to organize better your testing project in a standardized manner.
 
-![foldersstruct](https://user-images.githubusercontent.com/39283957/60275444-56e55380-98d0-11e9-9c91-87ec1ba272b0.png)
+![foldersstructcolpased](https://user-images.githubusercontent.com/39283957/60276554-3ae2b180-98d2-11e9-8488-fde5504445fe.png)
 
-**Description:**
+
+**Folder's Description:**
 
   Model      - Stows the classes that represent your object's properties.
 
   ObjectTest - Stows the classes that represent your tests scenarios.
 
-  TestData - Stows the json file that represent your tests data (Pré-conditions and Expected Results).
+  TestData   - Stows the json file that represent your tests data (Pré-conditions and Expected Results).
 
 - We neet to add the "using" directives into you testing class as bellow:
 
@@ -45,8 +48,13 @@ using QATestingCore.IntegratedTests.Authentications;
 ```
 `We will discuss about each one of those QATestingCore namespaces soon.`
 
-### Second
-- We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-conditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
+### Third
+
+In the folder "ObjectTest" add a new class that will represents your ObjectTestingClass.
+
+
+
+We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-conditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
 
 ```csharp 
  public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
