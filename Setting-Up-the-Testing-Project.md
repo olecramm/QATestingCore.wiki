@@ -19,10 +19,17 @@ Once you have already setup your testing project dependencies, we will have some
 
 ### First
 
-- We suggest to create the following folder structure to organize better your testing project in a standardized manner.
+We suggest to create the following folder structure to organize better your testing project in a standardized manner.
 
+![foldersstruct](https://user-images.githubusercontent.com/39283957/60275444-56e55380-98d0-11e9-9c91-87ec1ba272b0.png)
 
+**Description:**
 
+  Model      - Stows the classes that represent your object's properties.
+
+  ObjectTest - Stows the classes that represent your tests scenarios.
+
+  TestData - Stows the json file that represent your tests data (Pré-conditions and Expected Results).
 
 - We neet to add the "using" directives into you testing class as bellow:
 
