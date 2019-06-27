@@ -84,8 +84,6 @@ public void TC_03_AssertActionPUTApiValuesByID_OK(string tesCaseName, string res
     Assert.True(result);
 }
 ```
-`FYI.: During hands-on code, there will be documentation that helps to understand the methods and it´s arguments.`
-
 - **Assert Context**
 
 Asserting the responses depends on your tests expected results, there are methods that cover the most common validations, but it´s possible to develop your personal asserting method.
@@ -108,3 +106,5 @@ public void TC_03_AssertActionPUTApiValuesByID_OK(string tesCaseName, string res
     Assert.True(result);
 }
 ```
+`Observation: 
+During hands-on code, there will be documentation that helps to understand the methods and it´s arguments.`
