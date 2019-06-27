@@ -6,7 +6,7 @@ After a few months working with integration tests for Restful microservices, we 
 ************
 Docs
 ************
-
+* [[Getting Started]]
 ************
 Update Notes
 ************
