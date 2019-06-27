@@ -1,5 +1,3 @@
-## Getting Started with the QATestingCore
-
 ### First
 
 Let´s setup your project dependencies using `Nuget Package Solution Center`.
