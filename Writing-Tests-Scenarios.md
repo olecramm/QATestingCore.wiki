@@ -20,4 +20,9 @@ The test context code will be as bellow;
         }
 ```
 
+Let's go through out these scenario's parts:
+
+- **Arrange**
+
+In the arrange we need first to have our URIBuilder object. For this it needed to declare the object as a global variable and initialize it in the test class constructor.
 
