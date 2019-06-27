@@ -19,7 +19,7 @@ using QATestingCore.IntegratedTests.Authentications;
 `We will discuss about each one of those QATestingCore namespaces soon.`
 
 ### Second
-- We need to assign our testing class with the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-consditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
+- We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-consditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
 
 ```csharp 
  public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
