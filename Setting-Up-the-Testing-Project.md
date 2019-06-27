@@ -91,3 +91,12 @@ Into this json file we sugest the structure as a sample bellow, but feel free to
   }
 }
 ```
+### Fifth
+
+Inside the the BaseEnvironment.json file, it´s needed to setup the parameter containing the json file path, in order to the system load it before the first test.
+```json
+"testDataPath": {
+    "filePath": "\\TestsData\\ValuesControllerTestsData.json"
+  }
+
+```
