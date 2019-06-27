@@ -26,4 +26,3 @@ public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
 ```
 - Now, create into you testing project the a jsonfile as `BaseEnvironment.json` (As Image bellow):
 
-
