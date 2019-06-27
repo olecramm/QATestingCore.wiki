@@ -1,9 +1,29 @@
-# Getting Started with the QATestingCore
+## Getting Started with the QATestingCore
 
-## Basic Usage
-Once you have already loaded QAtestingCore lib from Nuget into your testing project dependencies, we will have some steps to setup your testing project properly.
+Fistly, setup your project dependencies using `Nuget Package Solution Center`.
+
+We will consider the following libraries:
+- Xunit
+- QATestingCore
+
+Or setup directly in the file `XUnitTestProject.csproj ` adding as following
+
+```csharp
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.9.0" />
+    <PackageReference Include="xunit" Version="2.4.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.4.0" />
+  </ItemGroup>
+```
+Once you have already setup your testing project dependencies, we will have some steps to setup your testing project properly.
 
 ### First
+
+- We suggest to create the following folder structure to organize better your testing project in a standardized manner.
+
+
+
+
 - We neet to add the "using" directives into you testing class as bellow:
 
 ```csharp
@@ -19,7 +39,7 @@ using QATestingCore.IntegratedTests.Authentications;
 `We will discuss about each one of those QATestingCore namespaces soon.`
 
 ### Second
-- We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-consditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
+- We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-conditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
 
 ```csharp 
  public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
