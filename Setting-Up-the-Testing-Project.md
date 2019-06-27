@@ -32,9 +32,23 @@ We suggest to create the following folder structure to organize better your test
 
   ObjectTest - Stows the classes that represent your tests scenarios.
 
-  TestData   - Stows the json file that represent your tests data (Pré-conditions and Expected Results).
+  TestData   - Stows the json file that represent your tests data (Pré-conditions and Expected 
 
-- We neet to add the "using" directives into you testing class as bellow:
+### Third
+
+In the folder "ObjectTest" add a new class that will represents your ObjectTestingClass. Afterward we need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-conditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
+
+```csharp 
+ public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
+    {
+        readonly ScenarioContext scenerioContext;
+
+        public ValuesControllerIntegratedTest(ScenarioContext scenearioContext)
+        {
+            this.scenerioContext = scenearioContext;
+        }
+```
+Let´s adding the "using" directives into you testing class as bellow:
 
 ```csharp
 using System;
@@ -48,29 +62,13 @@ using QATestingCore.IntegratedTests.Authentications;
 ```
 `We will discuss about each one of those QATestingCore namespaces soon.`
 
-### Third
+### Forth
 
-In the folder "ObjectTest" add a new class that will represents your ObjectTestingClass.
-
-
-
-We need to sign our testing class to the xunit Inteface `IClassFixture<ScenarioContext>`, this makes that each time you run your tests, the compiler will execute methods that prapare common pre-conditions to all tests, saving processing and time, for instance, settings data like, endpoints, oauth parameter etc... Do like bellow into your class:
-
-```csharp 
- public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
-    {
-        readonly ScenarioContext scenerioContext;
-
-        public ValuesControllerIntegratedTest(ScenarioContext scenearioContext)
-        {
-            this.scenerioContext = scenearioContext;
-        }
-```
-- Now, create into you testing project the a jsonfile as `BaseEnvironment.json` (As Image bellow):
+Now, let's create into your testing project root, a jsonfile as `BaseEnvironment.json`. It represents all common datas for your tests scenarios.(As Image bellow):
 
 ![base_fileWhite](https://user-images.githubusercontent.com/39283957/60270687-48df0500-98c7-11e9-9b80-31abcc196003.png)
 
-- Into this json file we sugest bellow the structure as a sample, but feel free to design by your on:
+Into this json file we sugest the structure as a sample bellow, but feel free to design by your on:
 ```xml
 {
   "endpoints": {
