@@ -60,7 +60,7 @@ using QATestingCore.IntegratedTests.Authentications;
 ```
 `We will discuss about each one of those QATestingCore namespaces soon.`
 
-### Forth
+### Fourth
 
 Now, let's create into your testing project root, a jsonfile as `BaseEnvironment.json`. It represents all common datas for your tests scenarios.(As Image bellow):
 
