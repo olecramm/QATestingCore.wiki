@@ -7,6 +7,8 @@ After a few months working with integration tests for Restful microservices, we 
 
 * [[Setting Up the Testing Project]]
 * [[Writing Tests Scenarios]]
+* [[Using QATestingCore Lib]]
+
 
 ************
 ## Update Notes
