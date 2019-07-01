@@ -2,6 +2,10 @@
 
 Authentication´s namespace stows classes that represents the funcionalities responsible for provide the security keys with the authentications server, utilizing the differents patterns.
 
+```csharp
+using QATestingCore.IntegratedTests.Authentications;
+```
+
 ### Bearer Authentication
 
 There an implementation sample as a good practice.
