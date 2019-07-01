@@ -1,6 +1,6 @@
-## Getting Inside
+## Getting Into the Namespaces
 
-* [[Actions Handler]]
+* [[ActionsHandler]]
 * [[Assertions]]
 * [[Authentications]]
 * [[TestUtils]]
