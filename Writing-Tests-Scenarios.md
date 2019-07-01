@@ -6,7 +6,7 @@ The test context code will be as bellow;
 
 ```csharp
 [Theory]
-[InlineData(<your input pre-condition 1>, <pre-condition 2>, <pre-condition 3>)]
+[InlineData(<your input pre-condition 1>, <pre-condition 2>, <expected result>)]
 public void TC_03_AssertActionPUTApiValuesByID_OK(string tesCaseName, string resourcePath, HttpStatusCode expectedResult)
 {
     //Arrange
@@ -25,7 +25,7 @@ Let's go through out these scenario's parts:
 
 - **Arrange**
 
-In the arrange we need first to have our URIBuilder object. For this it needed to declare the object as a global variable and initialize it in the test class constructor.
+In the arrange we need first to have our URIBuilder object. For this, it needed to declare the object as a global variable and initialize it in the test class constructor.
 
 ```csharp
 public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
@@ -41,7 +41,7 @@ public class ValuesControllerIntegratedTest : IClassFixture<ScenarioContext>
 }
 ```
 
-And coming back to your test case, you will need to set the resource path into your URIBuilder object and in case of you request be POST, PUT you need to setup you paramsBody object using method from the QAtestingCore Utils, as bellow:
+And coming back to your test case, you will need to set the resource path into your URIBuilder object and in case of your request be POST, PUT, you need to setup the paramsBody object using method from the QAtestingCore Utils, as bellow:
 
 ```csharp
 [Theory]
@@ -80,8 +80,7 @@ public void TC_03_AssertActionPUTApiValuesByID_OK(string tesCaseName, string res
     var response = _httpPutRequest.MakePutRequest(uriBuilder, paramsBody);
 
     //Assert
-    var result = StatusCodeAssertions.AssertStatusCode(response.StatusCode, expectedResult);
-    Assert.True(result);
+
 }
 ```
 - **Assert Context**
