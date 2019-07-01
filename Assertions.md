@@ -17,3 +17,4 @@ The most commom assertions along the integration testing are:
 
 ### Validate Json Schema
 
+![assertjsonschema](https://user-images.githubusercontent.com/39283957/60436602-c31eca80-9be2-11e9-8e0d-9db3f6e7843a.png)
