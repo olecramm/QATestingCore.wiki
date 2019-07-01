@@ -11,6 +11,10 @@ After a few months working with integration tests for Restful microservices, we 
 
 ## Getting Into the Namespaces
 
+* [[ActionsHandler]]
+* [[Assertions]]
+* [[Authentications]]
+* [[TestUtils]]
 
 ************
 ## Update Notes
