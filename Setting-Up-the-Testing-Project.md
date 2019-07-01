@@ -100,3 +100,4 @@ Inside the the BaseEnvironment.json file, it´s needed to setup the parameter co
   }
 
 ```
+Now, build your project and check if all works fine!
