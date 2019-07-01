@@ -2,6 +2,10 @@
 
 This namespace gathers classes that represents the different vallidations. By the moment, we kept the most commom ones. It is designed aiming to add new classes and methods.
 
+```csharp
+using QATestingCore.IntegratedTests.Assertions;
+```
+
 The most commom assertions along the integration testing are:
 - Status Code Validation
 - Data Integrity after integration
