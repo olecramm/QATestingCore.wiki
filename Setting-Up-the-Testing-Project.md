@@ -11,6 +11,7 @@ Or setup directly in the file `XUnitTestProject.csproj ` adding as following
 ```csharp
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="15.9.0" />
+    <PackageReference Include="QATestingCore.IntegratedTests" Version="1.0.0" />
     <PackageReference Include="xunit" Version="2.4.0" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.4.0" />
   </ItemGroup>
