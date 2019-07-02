@@ -67,7 +67,7 @@ Now, let's create into your testing project root, a jsonfile as `BaseEnvironment
 
 ![base_fileWhite](https://user-images.githubusercontent.com/39283957/60270687-48df0500-98c7-11e9-9b80-31abcc196003.png)
 
-Into this json file we sugest the structure as a sample bellow, but feel free to design by your on:
+Into this json file we sugest the structure as a sample bellow, but feel free to design your own:
 ```xml
 {
   "endpoints": {
