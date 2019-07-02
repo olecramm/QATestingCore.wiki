@@ -16,7 +16,7 @@ Or setup directly in the file `XUnitTestProject.csproj ` adding as following
     <PackageReference Include="xunit.runner.visualstudio" Version="2.4.0" />
   </ItemGroup>
 ```
-Once you have already setup your testing project dependencies, we will have some steps to setup your testing project properly.
+Once you have already setup your testing project dependencies, we will have some steps to setup in your testing project properly.
 
 ### Second
 
@@ -31,7 +31,7 @@ We suggest to create the following folder structure to organize better your test
 
   ObjectTest - Stows the classes that represent your tests scenarios.
 
-  TestData   - Stows the json file that represent your tests data (Pré-conditions and Expected 
+  TestData   - Stows the json file that represent your tests data (Pre-requirements, Expected results, JsonSchema) 
 
 ### Third
 
