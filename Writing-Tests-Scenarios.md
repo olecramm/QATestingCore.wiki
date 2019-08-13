@@ -1,8 +1,32 @@
 ### Testing Scenario
 
-For integration tests, after some analises we've decided whether using BDD or not, and our decision was not using it for Integrated tests because the test's scenarios are plenty similar and it was difficulting to mantain the scenarios updated, impacting on effort and time of the project. So, the best and enough approch was adopt as used in unit testing phase.
+For integration tests, after some analises we've decided whether using BDD or not, and our decision was not using it for Integrated tests because the test's scenarios are plenty similar and it was difficulting to mantain the scenarios updated, impacting on effort and time of the project. So, the best and enough approach was adopt as used in unit testing phase.
 
 The test context code will be as bellow;
+
+**First**, we need to declare some global objects into your test class, then bellow we suggested such objects declarings:
+
+```csharp
+ private static UriBuilder uriBuilder; // This object will be used to stow the URI of wich test.
+ private static IHttpGetRequest _httpGetRequest = new HttpGetRequest(); //Global object declaration to implement GET request in your test class.
+ private static IHttpPostRequest _httpPostRequest = new HttpPostRequest();//Global object declaration to implement POST request in your test class.
+ private static IHttpPutRequest _httpPutRequest = new HttpPutRequest();//Global object declaration to implement PUT request in your test class.
+ private static IHttpDelRequest _httpDelRequest = new HttpDelRequest();//Global object declaration to implement DEL request in your test class.
+ private static IOAuthentication _oauthAuthentication = new OAuthentication();//Global object declaration to implement OAuth request in your test class.
+```
+
+**Second**, it's recomended to initialize the URIBuilder in the class's constructor, as below:
+<br/> Obs.: As the example below, we are initializing the object with the service url that is stowed within the file BaseEnvironment.json.
+```csharp
+
+ public ClassNameContructor(ScenarioContext scenarioContext)
+ {
+     this.scenarioContext = scenarioContext;
+     uriBuilder = new UriBuilder(this.scenarioContext.BaseEnvironmentObj["endpoints"]["service_1"].ToString());
+ }
+
+```
+**Third**, follow below the suggested testing writen to standardize your tests cases.
 
 ```csharp
 [Theory]
